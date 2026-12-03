@@ -44,10 +44,10 @@ quest: "Write clean code, build cool things, keep shipping."
 
 ### `> hud_metrics` // 像素状态面板
 
-<!-- 核心统计 + 语言占比（浅灰底与 GitHub 浅色主页融合，紫罗兰与暖橙配色呼应像素角色） -->
+<!-- 核心统计 + 语言占比（使用稳定可用的 github-readme-stats-fast 镜像） -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fivvvvvv&show_icons=true&bg_color=f6f8fa&border_color=d0d7de&border_radius=0&title_color=7c5dfa&icon_color=d9754f&text_color=24292f" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fivvvvvv&layout=compact&bg_color=f6f8fa&border_color=d0d7de&border_radius=0&title_color=7c5dfa&text_color=24292f" height="175" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=fivvvvvv&show_icons=true&bg_color=f6f8fa&border_color=d0d7de&border_radius=0&title_color=7c5dfa&icon_color=d9754f&text_color=24292f" height="175" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=fivvvvvv&layout=compact&bg_color=f6f8fa&border_color=d0d7de&border_radius=0&title_color=7c5dfa&text_color=24292f" height="175" />
 </p>
 
 <!-- 连续打卡统计 -->
@@ -55,19 +55,9 @@ quest: "Write clean code, build cool things, keep shipping."
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=fivvvvvv&background=f6f8fa&border=d0d7de&border_radius=0&stroke=d0d7de&ring=7c5dfa&fire=d9754f&currStreakNum=24292f&sideNums=24292f&currStreakLabel=7c5dfa&sideLabels=d9754f&dates=57606a" />
 </p>
 
-<!-- 活跃度折线图 -->
+<!-- 个人综合概览与贡献折线图（替代失效的 activity-graph） -->
 <p align="center">
-  <img src="https://activity-graph.herokuapp.com/graph?username=fivvvvvv&bg_color=f6f8fa&color=57606a&line=d9754f&point=7c5dfa&area=true&area_color=7c5dfa&radius=0" width="95%" />
-</p>
-
-<p align="center">
-  <img src="./assets/pixel-divider.svg" width="100%" />
-</p>
-
-### `> achievements` // 像素奖杯
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=fivvvvvv&theme=flat&no-bg=true&row=1&margin-w=12" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fivvvvvv&theme=default" width="95%" />
 </p>
 
 <p align="center">
