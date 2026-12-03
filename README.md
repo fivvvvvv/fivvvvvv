@@ -41,9 +41,13 @@
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">
     <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=nextlevelbuilder&repo=ui-ux-pro-max-skill&bg_color=f6f8fa&border_color=d0d7de&border_radius=0&title_color=7c5dfa&icon_color=d9754f&text_color=24292f" />
   </a>
+</p>
+<p align="center">
   <a href="https://github.com/yetone/magpie">
     <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=yetone&repo=magpie&bg_color=f6f8fa&border_color=d0d7de&border_radius=0&title_color=7c5dfa&icon_color=d9754f&text_color=24292f" />
   </a>
+</p>
+<p align="center">
   <a href="https://github.com/magpie-community/plugins">
     <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=magpie-community&repo=plugins&bg_color=f6f8fa&border_color=d0d7de&border_radius=0&title_color=7c5dfa&icon_color=d9754f&text_color=24292f" />
   </a>
@@ -57,7 +61,7 @@
 
 <!-- 核心统计 + 语言占比（使用稳定可用的 github-readme-stats-fast 镜像） -->
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=fivvvvvv&show_icons=true&bg_color=f6f8fa&border_color=d0d7de&border_radius=0&title_color=7c5dfa&icon_color=d9754f&text_color=24292f" height="175" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=fivvvvvv&show_icons=true&hide_rank=true&bg_color=f6f8fa&border_color=d0d7de&border_radius=0&title_color=7c5dfa&icon_color=d9754f&text_color=24292f" height="175" />
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=fivvvvvv&layout=compact&bg_color=f6f8fa&border_color=d0d7de&border_radius=0&title_color=7c5dfa&text_color=24292f" height="175" />
 </p>
 
