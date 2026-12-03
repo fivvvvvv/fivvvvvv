@@ -38,18 +38,18 @@
 ### `> quests` // 参与贡献的项目
 
 <p align="center">
-  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=nextlevelbuilder&repo=ui-ux-pro-max-skill&bg_color=f6f8fa&border_color=d0d7de&border_radius=0&title_color=7c5dfa&icon_color=d9754f&text_color=24292f" />
+  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pulls?q=is%3Apr+author%3Afivvvvvv">
+    <img src="./assets/quest-ui-ux-pro-max.svg" width="100%" alt="Quest 01: ui-ux-pro-max-skill contributions" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/magpie-community/plugins/pulls?q=is%3Apr+author%3Afivvvvvv">
+    <img src="./assets/quest-magpie-plugins.svg" width="100%" alt="Quest 02: magpie-community/plugins contributions" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/yetone/magpie">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=yetone&repo=magpie&bg_color=f6f8fa&border_color=d0d7de&border_radius=0&title_color=7c5dfa&icon_color=d9754f&text_color=24292f" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/magpie-community/plugins">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=magpie-community&repo=plugins&bg_color=f6f8fa&border_color=d0d7de&border_radius=0&title_color=7c5dfa&icon_color=d9754f&text_color=24292f" />
+    <img src="./assets/quest-magpie.svg" width="100%" alt="Quest 03: yetone/magpie ecosystem" />
   </a>
 </p>
 
