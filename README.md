@@ -44,20 +44,20 @@ quest: "Write clean code, build cool things, keep shipping."
 
 ### `> hud_metrics` // 像素状态面板
 
-<!-- 核心统计 + 语言占比（深黑底 + 灰蓝像素边框 + 紫罗兰标题 + 暖橙图标） -->
+<!-- 核心统计 + 语言占比（浅灰底与 GitHub 浅色主页融合，紫罗兰与暖橙配色呼应像素角色） -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fivvvvvv&show_icons=true&bg_color=0b0c14&border_color=3a4158&border_radius=0&title_color=9d84e8&icon_color=d9754f&text_color=c9d1d9" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fivvvvvv&layout=compact&bg_color=0b0c14&border_color=3a4158&border_radius=0&title_color=9d84e8&text_color=c9d1d9" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api?username=fivvvvvv&show_icons=true&bg_color=f6f8fa&border_color=d0d7de&border_radius=0&title_color=7c5dfa&icon_color=d9754f&text_color=24292f" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fivvvvvv&layout=compact&bg_color=f6f8fa&border_color=d0d7de&border_radius=0&title_color=7c5dfa&text_color=24292f" height="175" />
 </p>
 
-<!-- 连续打卡统计（直角边框 + 紫橙配色） -->
+<!-- 连续打卡统计 -->
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fivvvvvv&background=0b0c14&border=3a4158&border_radius=0&stroke=3a4158&ring=9d84e8&fire=d9754f&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=9d84e8&sideLabels=d9754f&dates=8b949e" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fivvvvvv&background=f6f8fa&border=d0d7de&border_radius=0&stroke=d0d7de&ring=7c5dfa&fire=d9754f&currStreakNum=24292f&sideNums=24292f&currStreakLabel=7c5dfa&sideLabels=d9754f&dates=57606a" />
 </p>
 
-<!-- 活跃度折线图（紫罗兰网格与节点 + 暖橙折线） -->
+<!-- 活跃度折线图 -->
 <p align="center">
-  <img src="https://activity-graph.herokuapp.com/graph?username=fivvvvvv&bg_color=0b0c14&color=9d84e8&line=d9754f&point=9d84e8&area=true&area_color=9d84e8&radius=0" width="95%" />
+  <img src="https://activity-graph.herokuapp.com/graph?username=fivvvvvv&bg_color=f6f8fa&color=57606a&line=d9754f&point=7c5dfa&area=true&area_color=7c5dfa&radius=0" width="95%" />
 </p>
 
 <p align="center">
@@ -67,7 +67,7 @@ quest: "Write clean code, build cool things, keep shipping."
 ### `> achievements` // 像素奖杯
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=fivvvvvv&theme=onedark&no-bg=true&row=1&margin-w=12" />
+  <img src="https://github-profile-trophy.vercel.app/?username=fivvvvvv&theme=flat&no-bg=true&row=1&margin-w=12" />
 </p>
 
 <p align="center">
@@ -77,7 +77,7 @@ quest: "Write clean code, build cool things, keep shipping."
 ### `> arcade_snake` // 像素贪吃蛇
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/fivvvvvv/fivvvvvv/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+  <img src="https://raw.githubusercontent.com/fivvvvvv/fivvvvvv/output/github-contribution-grid-snake.svg" alt="Snake animation" />
 </p>
 
 <!-- 底部 CRT 像素风收尾 -->

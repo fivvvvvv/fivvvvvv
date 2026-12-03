@@ -1,35 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 84" width="800" height="84">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 72" width="800" height="72">
   <defs>
     <pattern id="crt" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="2" fill="rgba(0, 0, 0, 0.25)" />
+      <rect width="4" height="2" fill="rgba(0, 0, 0, 0.18)" />
       <rect y="2" width="4" height="2" fill="rgba(255, 255, 255, 0.03)" />
     </pattern>
   </defs>
-  <rect width="800" height="84" fill="#0b0c14" />
-  <rect x="2" y="2" width="796" height="80" fill="none" stroke="#3a4158" stroke-width="2" />
-  <rect x="24" y="64" width="752" height="4" fill="#3a4158" />
+  <!-- 透明外背景，仅保留像素地板线与坐姿小伙伴 -->
+  <rect x="40" y="58" width="720" height="3" fill="#8b949e" opacity="0.45" />
 
   <!-- 迷你像素猫坐姿 -->
-  <g transform="translate(220, 36)">
+  <g transform="translate(216, 30)">
     <rect x="0" y="0" width="4" height="4" fill="#9d84e8" />
     <rect x="20" y="0" width="4" height="4" fill="#9d84e8" />
     <rect x="0" y="4" width="24" height="20" fill="#9d84e8" />
     <rect x="24" y="16" width="6" height="4" fill="#9d84e8" />
     <rect x="26" y="8" width="4" height="8" fill="#9d84e8" />
-    <rect x="4" y="10" width="4" height="6" fill="#0b0c14" />
-    <rect x="16" y="10" width="4" height="6" fill="#0b0c14" />
+    <rect x="4" y="10" width="4" height="6" fill="#1b1d2b" />
+    <rect x="16" y="10" width="4" height="6" fill="#1b1d2b" />
     <rect x="0" y="4" width="24" height="20" fill="url(#crt)" />
   </g>
 
-  <text x="400" y="50" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="13" letter-spacing="3" fill="#8b949e">THANKS FOR VISITING // FIVVVVVV</text>
+  <text x="400" y="45" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="bold" letter-spacing="3" fill="#6e7781">THANKS FOR VISITING // FIVVVVVV</text>
 
   <!-- 迷你橙色小人 -->
-  <g transform="translate(556, 40)">
+  <g transform="translate(560, 34)">
     <rect x="4" y="0" width="22" height="20" fill="#d9754f" />
     <rect x="0" y="8" width="4" height="6" fill="#d9754f" />
     <rect x="26" y="8" width="4" height="6" fill="#d9754f" />
-    <rect x="8" y="6" width="4" height="6" fill="#0b0c14" />
-    <rect x="18" y="6" width="4" height="6" fill="#0b0c14" />
+    <rect x="8" y="6" width="4" height="6" fill="#1b1d2b" />
+    <rect x="18" y="6" width="4" height="6" fill="#1b1d2b" />
     <rect x="4" y="0" width="22" height="20" fill="url(#crt)" />
   </g>
 </svg>
