@@ -17,16 +17,9 @@
   <img src="./assets/pixel-divider.svg" width="100%" />
 </p>
 
-### `> whoami` // 角色档案
-
-```yaml
-player: fivvvvvv
-palette: "#0b0c14 | #9d84e8 | #d9754f | #3a4158"
-companions:
-  - Purple Pixel Cat (CRT Edition)
-  - Orange Block Buddy
-quest: "Write clean code, build cool things, keep shipping."
-```
+<p align="center">
+  <i>👾 「在 0 与 1 的像素缝隙里写代码，带着紫猫和橙方块一起刷副本、打 Bug。」</i>
+</p>
 
 <p align="center">
   <img src="./assets/pixel-divider.svg" width="100%" />
@@ -36,6 +29,24 @@ quest: "Write clean code, build cool things, keep shipping."
 
 <p align="center">
   <img src="./assets/pixel-inventory.svg" width="100%" alt="Pixel RPG Inventory" />
+</p>
+
+<p align="center">
+  <img src="./assets/pixel-divider.svg" width="100%" />
+</p>
+
+### `> quests` // 参与贡献的项目
+
+<p align="center">
+  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=nextlevelbuilder&repo=ui-ux-pro-max-skill&bg_color=f6f8fa&border_color=d0d7de&border_radius=0&title_color=7c5dfa&icon_color=d9754f&text_color=24292f" />
+  </a>
+  <a href="https://github.com/yetone/magpie">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=yetone&repo=magpie&bg_color=f6f8fa&border_color=d0d7de&border_radius=0&title_color=7c5dfa&icon_color=d9754f&text_color=24292f" />
+  </a>
+  <a href="https://github.com/magpie-community/plugins">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=magpie-community&repo=plugins&bg_color=f6f8fa&border_color=d0d7de&border_radius=0&title_color=7c5dfa&icon_color=d9754f&text_color=24292f" />
+  </a>
 </p>
 
 <p align="center">
